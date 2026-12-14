@@ -49,7 +49,6 @@ body {
 .header .btn-all {
   position: relative;
   z-index: 2;
-  gap: 5px;
   width: 60px;
   height: 100%;
 }
@@ -85,9 +84,17 @@ body {
   border-bottom: 1px solid #ccc;
 }
 .header .gnb .depth02 {
-  display: none;
-  padding: 15px 0;
+  height: 0;
+  overflow: hidden;
+  padding: 0;
   background-color: #eee;
+  transition: all 0.25s ease;
+}
+.header .gnb .depth02 li:first-child {
+  padding-top: 15px;
+}
+.header .gnb .depth02 li:last-child {
+  padding-bottom: 15px;
 }
 .header .gnb .depth02 a {
   display: block;
@@ -95,8 +102,155 @@ body {
   font-size: 14px;
 }
 
+.main-visual {
+  position: relative;
+}
+.main-visual .slogan {
+  position: absolute;
+  bottom: 150px;
+  left: 20px;
+  font-size: clamp(42px, 6vw, 64px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+}
+.main-visual .scroll-down {
+  display: flex;
+  position: absolute;
+  bottom: 50px;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #fff;
+}
+.main-visual .scroll-down span {
+  display: inline-block;
+  animation: scroll-animation 2s ease-in-out 0s infinite;
+}
+.main-visual .scroll-down span:nth-child(1) {
+  animation-delay: 1s;
+}
+.main-visual .scroll-down span:nth-child(2) {
+  animation-delay: 1.05s;
+}
+.main-visual .scroll-down span:nth-child(3) {
+  animation-delay: 1.1s;
+}
+.main-visual .scroll-down span:nth-child(4) {
+  animation-delay: 1.15s;
+}
+.main-visual .scroll-down span:nth-child(5) {
+  animation-delay: 1.2s;
+}
+.main-visual .scroll-down span:nth-child(6) {
+  animation-delay: 1.25s;
+}
+.main-visual .scroll-down span:nth-child(7) {
+  animation-delay: 1.3s;
+}
+.main-visual .scroll-down span:nth-child(8) {
+  animation-delay: 1.35s;
+}
+.main-visual .scroll-down span:nth-child(9) {
+  animation-delay: 1.4s;
+}
+.main-visual .scroll-down span:nth-child(10) {
+  animation-delay: 1.45s;
+}
+.main-visual .scroll-arrow {
+  display: flex;
+  position: absolute;
+  bottom: 10px;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  color: #fff;
+}
+.main-visual .scroll-arrow span {
+  margin-top: -7px;
+  font-size: 16px;
+  animation: scroll-arrow-animation 2s ease-in-out 0s infinite;
+}
+.main-visual .scroll-arrow span:nth-child(1) {
+  animation-delay: 0s;
+}
+.main-visual .scroll-arrow span:nth-child(2) {
+  animation-delay: 0.25s;
+}
+.main-visual .scroll-arrow span:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.main-visual .scroll-arrow span:nth-child(4) {
+  animation-delay: 0.75s;
+}
 .main-visual video {
   height: 100vh;
   -o-object-fit: cover;
      object-fit: cover;
+}
+
+.banner {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  aspect-ratio: 2/1;
+  background-size: cover;
+  padding: 20px;
+}
+.banner .eng {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #f00;
+}
+.banner .title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.banner a {
+  display: flex;
+  align-self: flex-start;
+  margin-top: auto;
+  background-color: #fff;
+}
+.banner.banner01 {
+  background-image: url(../images/main/main_smart_banner_bg1_m.jpg);
+}
+.banner.banner02 {
+  background-image: url(../images/main/main_smart_banner_bg2_m.jpg);
+}
+.banner.banner03 {
+  background-image: url(../images/main/main_smart_banner_bg3_m.jpg);
+}
+
+@keyframes scroll-animation {
+  0% {
+    opacity: 0;
+    transform: translateY(-50%) rotateX(90deg);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(50%) rotateX(-90deg);
+  }
+}
+@keyframes scroll-arrow-animation {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
 }
