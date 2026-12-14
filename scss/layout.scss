@@ -109,6 +109,8 @@ body {
 }
 .main-visual {
   position: relative;
+  height: 100svh;
+  overflow: hidden;
   .slogan {
     position: absolute;
     bottom: 150px;
@@ -194,7 +196,8 @@ body {
   }
 
   video {
-    height: 100vh;
+    height: 100%;
+    width: 100%;
     object-fit: cover;
   }
 }
