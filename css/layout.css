@@ -1,7 +1,3 @@
-body {
-  font-family: "Pretendard", sans-serif;
-}
-
 .header {
   display: flex;
   position: fixed;
@@ -70,12 +66,15 @@ body {
 }
 .header .gnb {
   position: absolute;
+  top: 0;
   left: 100%;
+  box-sizing: border-box;
   width: 100%;
-  height: 100vh;
+  height: 100dvh;
+  overflow-y: auto;
   padding-top: 60px;
   background-color: #fff;
-  transition: all 0.5s ease;
+  transition: left 0.5s ease;
 }
 .header .gnb .depth01 {
   display: block;
@@ -111,7 +110,7 @@ body {
   position: absolute;
   bottom: 150px;
   left: 20px;
-  font-size: clamp(42px, 6vw, 64px);
+  font-size: clamp(24px, 6vw, 48px);
   font-weight: 700;
   line-height: 1.2;
   color: #fff;
@@ -189,8 +188,8 @@ body {
   animation-delay: 0.75s;
 }
 .main-visual video {
-  height: 100%;
   width: 100%;
+  height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
 }
@@ -202,8 +201,8 @@ body {
   gap: 10px;
   width: 100%;
   aspect-ratio: 2/1;
-  background-size: cover;
   padding: 20px;
+  background-size: cover;
 }
 .banner .eng {
   font-size: 14px;
@@ -230,6 +229,265 @@ body {
 }
 .banner.banner03 {
   background-image: url(../images/main/main_smart_banner_bg3_m.jpg);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+.brand .category {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #e60044;
+}
+.brand .title {
+  font-size: 24px;
+  color: #555555;
+}
+.brand .title .tit1 {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 700;
+  color: #000;
+}
+.brand .desc {
+  margin-top: 24px;
+  font-size: 24px;
+}
+.brand .desc .desc1 {
+  margin-bottom: 24px;
+}
+.brand .desc .desc2 {
+  margin-bottom: 0;
+}
+.brand .desc .desc2 strong {
+  font-weight: 700;
+}
+.brand .list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.brand .list li a {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  aspect-ratio: 4/1;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+}
+.brand .list .story a {
+  background-color: #e60044;
+  background-image: url(../images/main/brand_logo_h.png);
+  background-position: right 20px top 0%;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.brand .list .value a {
+  background-color: #000;
+  background-image: url(../images/main/brand_logo_t.png);
+  background-position: right 20px top 0%;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.brand .list .mark a {
+  background-image: url(../images/main/brand_smart_life_bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.media {
+  overflow: hidden;
+}
+.media .slider a {
+  display: flex;
+  position: relative;
+  aspect-ratio: 1/1;
+}
+.media .slider a:after {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  content: "";
+}
+.media .slider a .txt-box {
+  display: flex;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  z-index: 2;
+  flex-direction: column;
+  padding: 10px;
+  color: #fff;
+}
+.media .slider a .txt-box .category {
+  font-size: 14px;
+  font-weight: 600;
+}
+.media .slider a .txt-box .title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.media .slider a .txt-box .date {
+  font-size: 14px;
+  font-weight: 500;
+}
+.media .slider a img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.about {
+  padding: 16px;
+  background-image: url(../images/main/main_invest_bg_m.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.about .txt-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+.about .txt-box .category {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #e60044;
+}
+.about .txt-box .title {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 800;
+  color: #fff;
+}
+.about .txt-box .desc {
+  margin-top: 24px;
+  font-size: 16px;
+  color: #555555;
+}
+.about .txt-box .more {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #e60044;
+}
+.about .icon-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.about .icon-box li {
+  width: 33.33%;
+  aspect-ratio: 1/1;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  transition: background-color 0.2s ease-in-out;
+}
+.about .icon-box li a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  height: 100%;
+}
+.about .icon-box li a img {
+  width: 30%;
+}
+.about .icon-box li a span {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+}
+.about .icon-box li:hover {
+  background-color: #e60044;
+}
+
+.promotion {
+  padding: 20px;
+}
+.promotion .txt-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.promotion .txt-box .category {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #e60044;
+}
+.promotion .txt-box .title {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 800;
+}
+.promotion .txt-box .desc {
+  font-size: 16px;
+  color: #555555;
+}
+.promotion .txt-box .more {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #e60044;
+}
+.promotion .video-box {
+  width: 100%;
+  aspect-ratio: 16/9;
+  margin-top: 24px;
+}
+.promotion .video-box iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.footer .footer-box {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+}
+.footer .footer-box .quick-menu {
+  font-weight: 600;
+}
+.footer .footer-box .quick-menu li {
+  margin-bottom: 1em;
+}
+.footer .footer-box .quick-menu li:first-child {
+  color: #e60044;
+}
+.footer .info-box {
+  padding: 20px;
+  font-size: 14px;
+  color: #999;
+}
+.footer .info-box dl div {
+  display: flex;
+}
+.footer .info-box dl div dt {
+  width: 100px;
+}
+.footer .info-box dl .customer {
+  color: #e60044;
+  font-weight: 700;
+  font-size: 20px;
 }
 
 @keyframes scroll-animation {

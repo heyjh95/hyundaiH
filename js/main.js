@@ -61,3 +61,7 @@ depth01List.forEach((item) => {
     //depth02.style.display = "block";
   });
 });
+const mediaSwiper = new Swiper(".section03 .slider", {
+  slidesPerView: 1.5, // 다음 슬라이드가 살짝 보이게
+  spaceBetween: 0,
+});
